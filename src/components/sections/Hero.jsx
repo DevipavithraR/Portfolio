@@ -17,7 +17,11 @@ export default function Hero({ ready }) {
 
   const titleY = useTransform(scrollYProgress, [0, 1], [0, -110])
   const metaY = useTransform(scrollYProgress, [0, 1], [0, -50])
-  const canvasOpacity = useTransform(scrollYProgress, [0, 0.85], [1, 0.15])
+  const canvasOpacity = useTransform(
+    scrollYProgress,
+    [0, 0.85],
+    [isMobile ? 0.5 : 1, 0.15],
+  )
   const fadeOut = useTransform(scrollYProgress, [0, 0.7], [1, 0])
 
   const show = ready ? 'show' : 'hidden'
