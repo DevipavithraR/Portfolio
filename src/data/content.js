@@ -2,7 +2,7 @@
  * ============================================================================
  *  CONTENT — every string on the site, sourced exclusively from
  *  Devi_Pavithra_R_Resume.pdf. No invented facts, metrics, links or claims.
- *  Link URLs (GitHub / LinkedIn) are placeholders to be swapped in one place.
+ *  Link URLs (GitHub / LinkedIn) point to the real profiles.
  * ============================================================================
  */
 
@@ -18,8 +18,8 @@ export const identity = {
   phone: '+91 9487801101',
   availability: 'Open to opportunities',
   links: {
-    github: '#', // TODO: replace with real GitHub profile URL
-    linkedin: '#', // TODO: replace with real LinkedIn profile URL
+    github: 'https://github.com/DevipavithraR',
+    linkedin: 'https://www.linkedin.com/in/devi-pavithra-r/',
   },
 }
 
